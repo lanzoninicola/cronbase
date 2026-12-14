@@ -29,4 +29,4 @@ ENV CRONBASE_DB=/data/cronbase.db
 USER cronbase
 
 ENTRYPOINT ["bun", "run", "src/cli.ts"]
-CMD ["start", "--db", "/data/cronbase.db"]
+CMD ["start", "--host", "0.0.0.0", "--port", "7433", "--db", "/data/cronbase.db"]
